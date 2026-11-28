@@ -1012,10 +1012,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T16:02:30Z",
-            "open_issues": 2023,
+            "open_issues": 2024,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39565,
+            "stars": 39576,
             "topics": [
               "ai",
               "machine-learning",
@@ -1170,7 +1170,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:08:36.657Z",
+    "last_updated": "2026-11-28T22:31:34.683Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of relevant resources for machine learning from explanatory supervision",
