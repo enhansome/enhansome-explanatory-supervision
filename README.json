@@ -1012,10 +1012,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T16:02:30Z",
-            "open_issues": 2024,
+            "open_issues": 2025,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39576,
+            "stars": 39592,
             "topics": [
               "ai",
               "machine-learning",
@@ -1106,7 +1106,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-06-03T15:17:31Z",
-            "open_issues": 27,
+            "open_issues": 28,
             "owner": "jphall663",
             "repo": "awesome-machine-learning-interpretability",
             "stars": 4089,
@@ -1170,7 +1170,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:31:34.683Z",
+    "last_updated": "2026-11-29T22:46:13.107Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of relevant resources for machine learning from explanatory supervision",
